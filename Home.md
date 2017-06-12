@@ -8,7 +8,7 @@ Welcome to the pyBogged wiki!
 |Table    | type |
 |Justified?| I don't know|
 +------------+----------+
-
+@this
 *italic* **bold**
 
 [http://wikipedia.com|external link]
