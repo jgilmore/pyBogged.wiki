@@ -11,5 +11,5 @@ Welcome to the pyBogged wiki!
 @this
 *italic* **bold**
 
-[http://wikipedia.com|external link]
-asdf[this](http://www.wikipedia.com)
+[https://wikipedia.org|external link]
+asdf[this](https://www.wikipedia.org)
